@@ -47,7 +47,7 @@ MANUAL_STEPS=()
 DESKTOP_PACKAGES=(
     niri quickshell dms dms-greeter greetd matugen dgop danksearch cliphist xwayland-satellite
     xdg-desktop-portal-gnome xdg-desktop-portal-gtk xdg-user-dirs xdg-utils
-    gnome-keyring adw-gtk3-theme qt6ct qt6-qtmultimedia brightnessctl playerctl cava
+    gnome-keyring gnome-keyring-pam adw-gtk3-theme qt6ct qt6-qtmultimedia brightnessctl playerctl cava
     wl-clipboard wl-mirror wlr-randr kanshi python3-pyqt6
     pipewire wireplumber pipewire-pulseaudio pavucontrol
     bluez NetworkManager NetworkManager-wifi NetworkManager-openconnect
