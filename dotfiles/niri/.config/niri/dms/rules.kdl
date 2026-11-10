@@ -7,14 +7,11 @@ workspace "browser" {
 workspace "research" {
     open-on-output "Acer Technologies KB272 G0 6629005315W01"
 }
-workspace "music" {
-    open-on-output "eDP-1"
+workspace "media" {
+    open-on-output "Acer Technologies KB272 G0 6629005315W01"
 }
 workspace "draw" {
     open-on-output "eDP-1"
-}
-workspace "media" {
-    open-on-output "Acer Technologies KB272 G0 6629005315W01"
 }
 
 window-rule {
@@ -75,22 +72,6 @@ window-rule {
     }
 }
 
-
-window-rule {
-    match app-id=r#"[sS]potify"#
-    match app-id=r#".*-music\.youtube\.com__-.*"#
-    
-    open-on-workspace       "music"
-    open-focused            true
-    open-maximized          true
-    open-maximized-to-edges false
-    open-fullscreen         false
-    opacity                 0.80
-    background-effect {
-        blur true
-    }
-}
-
 // Code apps (app-id matches are regexes, so anchor them: a bare "code" also matched
 // web apps like brave-claude.ai__code-Default)
 window-rule {
@@ -136,7 +117,10 @@ window-rule {
     match app-id="mpv"
     match app-id="org.gnome.Loupe"
     match app-id="brave-media-server.taile3ae02.ts.net__-Default"
+    match app-id="brave-bookorbit.taile3ae02.ts.net__-Default"
     match app-id="brave-www.youtube.com__-Default"
+    match app-id=r#"[sS]potify"#
+    match app-id=r#".*-music\.youtube\.com__-.*"#
     
     open-on-workspace "media"
     open-focused      true
