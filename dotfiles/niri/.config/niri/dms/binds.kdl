@@ -79,13 +79,14 @@ binds {
     Ctrl+Print { screenshot-screen; }
     Mod+Shift+S { spawn "dms" "screenshot"; }
     Print { screenshot; }
-    Mod+Shift+E { quit; }
+    Mod+Q { quit; }
     Ctrl+Alt+I allow-when-locked=true { spawn "playerctl" "previous"; }
     Ctrl+Alt+O allow-when-locked=true { spawn "playerctl" "play-pause"; }
     Ctrl+Alt+P allow-when-locked=true { spawn "playerctl" "next"; }
     Ctrl+Alt+V { spawn "copyq" "show"; }
     Mod+Alt+H { spawn "whisrs" "toggle"; }
-    Mod+E { spawn "nautilus"; }
+    Mod+E { spawn "ghostty" "-e" "yazi"; }
+    Mod+Shift+E { spawn "dfiles"; }
     Mod+Return { spawn "ghostty"; }
     Mod+Shift+A { spawn "antigravity"; }
     Mod+Shift+C { spawn "code"; }
