@@ -38,3 +38,14 @@ desc = "Mount/open device"
 on = ["M", "u"]
 run = "plugin mounts -- unmount"
 desc = "Unmount device"
+
+# Swap the defaults: z = zoxide (frequent), Z = fzf
+[[mgr.prepend_keymap]]
+on = "z"
+run = "plugin zoxide"
+desc = "Jump to a directory via zoxide"
+
+[[mgr.prepend_keymap]]
+on = "Z"
+run = "plugin fzf"
+desc = "Jump to a file/directory via fzf"
