@@ -24,6 +24,7 @@ micro = "latest"
 fastfetch = "latest"
 rclone = "latest"
 7zip = "latest"
+resvg = "latest"   # SVG previews in yazi
 # Static musl build on x86-64 Linux: the default (aqua) build needs glibc >= 2.34, which
 # breaks setup.sh on older distros (e.g. Ubuntu 20.04)
 "github:twpayne/chezmoi" = { version = "latest", platforms = { linux-x64 = { asset_pattern = "chezmoi_*_linux-musl_amd64.tar.gz" } } }
@@ -40,6 +41,7 @@ cmake = "latest"
 zig = "latest"     # C compiler for nvim-treesitter parsers, so gcc isn't needed
 claude = "latest"
 codex = "latest"
+agy = "latest"     # Google Antigravity CLI
 
 # Python CLIs, installed through uv (mise's pipx backend uses uv when it's available)
 "pipx:rich-cli" = "latest"
