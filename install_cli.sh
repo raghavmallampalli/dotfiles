@@ -40,8 +40,8 @@ SYSTEM_TOOLS=(
 # Commands the mise config is expected to provide (checked after install)
 MISE_COMMANDS=(
     nvim fzf rg fd bat zoxide duf vivid yazi lazygit lazydocker starship gum gh jq duckdb
-    tmux micro fastfetch rclone 7zz chezmoi btop
-    uv node npm cargo rustc java cmake zig claude codex
+    tmux micro fastfetch rclone 7zz resvg chezmoi btop
+    uv node npm cargo rustc java cmake zig claude codex agy
     rich nvitop gpustat
 )
 
