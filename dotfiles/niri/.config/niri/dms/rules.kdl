@@ -33,6 +33,7 @@ window-rule {
     match app-id="com.anthropic.Claude"
     match app-id=r#"notebook\.google\.com"#
     match app-id="Zotero"
+    match app-id="org.gnome.Evince"
 
     open-on-workspace    "research"
     open-focused         true
@@ -121,7 +122,7 @@ window-rule {
     match app-id="brave-www.youtube.com__-Default"
     match app-id=r#"[sS]potify"#
     match app-id=r#".*-music\.youtube\.com__-.*"#
-    
+
     open-on-workspace "media"
     open-focused      true
     open-fullscreen   true
