@@ -102,3 +102,4 @@ window-rule {
 
     open-on-workspace "code"
 }
+include "dms/input.kdl"
