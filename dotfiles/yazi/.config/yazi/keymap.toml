@@ -1,19 +1,29 @@
-[[manager.prepend_keymap]]
+[[mgr.prepend_keymap]]
 on = "H"
 run = "plugin duckdb -1"
 desc = "Scroll one column to the left"
 
-[[manager.prepend_keymap]]
+[[mgr.prepend_keymap]]
 on = "L"
 run = "plugin duckdb +1"
 desc = "Scroll one column to the right"
 
-[[manager.prepend_keymap]]
+[[mgr.prepend_keymap]]
 on = ["g", "o"]
 run = "plugin duckdb -open"
 desc = "open with duckdb"
 
-[[manager.prepend_keymap]]
+[[mgr.prepend_keymap]]
 on = ["g", "u"]
 run = "plugin duckdb -ui"
 desc = "open with duckdb ui"
+
+[[mgr.prepend_keymap]]
+on = "+"
+run = "plugin toggle-ratio"
+desc = "Cycle pane split 1:4:3 / 1:6:1 / 1:1:6"
+
+[[mgr.prepend_keymap]]
+on = [",", "z"]
+run = ["sort size --reverse=no", "sort alphabetical --reverse=no", "linemode size"]
+desc = "Show sizes (calculating folder sizes), keep alphabetical sort"
