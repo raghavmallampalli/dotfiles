@@ -27,3 +27,14 @@ desc = "Cycle pane split 1:4:3 / 1:6:1 / 1:1:6"
 on = [",", "z"]
 run = ["sort size --reverse=no", "sort alphabetical --reverse=no", "linemode size"]
 desc = "Show sizes (calculating folder sizes), keep alphabetical sort"
+
+# Devices (plugins/mounts.yazi): USB drives, SD cards, phones, cameras, network shares
+[[mgr.prepend_keymap]]
+on = ["M", "m"]
+run = "plugin mounts"
+desc = "Mount/open device"
+
+[[mgr.prepend_keymap]]
+on = ["M", "u"]
+run = "plugin mounts -- unmount"
+desc = "Unmount device"
