@@ -19,9 +19,8 @@ binds {
     Mod+1 { focus-workspace "code"; }
     Mod+2 { focus-workspace "browser"; }
     Mod+3 { focus-workspace "research"; }
-    Mod+4 { focus-workspace "music"; }
+    Mod+4 { focus-workspace "media"; }
     Mod+5 { focus-workspace "draw"; }
-    Mod+6 { focus-workspace "media"; }
     Mod+Alt+D { move-workspace-down; }
     Mod+Alt+U { move-workspace-up; }
     Mod+Ctrl+Alt+H { move-workspace-to-monitor-left; }
